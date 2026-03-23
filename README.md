@@ -8,7 +8,6 @@ Simlink connects computers you own to your AI workspace — so you can delegate 
 
 [![Website](https://img.shields.io/badge/Website-simlink.computer-blue?style=for-the-badge)](https://simlink.computer)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey?style=for-the-badge)](#installation)
-[![Security](https://img.shields.io/badge/SOC_2-Type_II-green?style=for-the-badge)](#enterprise-security)
 
 ---
 
